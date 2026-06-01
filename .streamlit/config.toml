@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#d33682"             # ခလုတ်နှင့် Slider အရောင်
+backgroundColor = "#f0f2f6"          # Dashboard နောက်ခံအရောင်
+secondaryBackgroundColor = "#ffffff" # Sidebar အရောင်
+textColor = "#262730"                # စာသားအရောင်
+font = "sans serif"                  # ဖောင့်အမျိုးအစား
+
+[server]
+headless = true
+port = 8501
+enableCORS = false
